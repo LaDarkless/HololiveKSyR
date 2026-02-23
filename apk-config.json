@@ -1,0 +1,15 @@
+{
+  "appName": "Own Music",
+  "appId": "com.ksyr.ownmusic",
+  "version": "2.3.1",
+  "description": "Own music player for me",
+  "icon": {
+    "enabled": true,
+    "path": "D:\\@$@%\\Race2ProfitAPK\\www\\icon.png"
+  },
+  "splash": {
+    "enabled": true,
+    "path": "www/splash.png",
+    "color": "#ffffff"
+  }
+}
